@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Météo Toulon</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Températures à Toulon</h1>
+    <canvas id="myChart" width="600" height="400"></canvas>
+
+    <script>
+        fetch('meteo.json')
+        .then(response => response.json())
+        .then(data => {
+            // Extraire les dates et la température moyenne
+            const jours = data.days.map(d => d.datetime);
+            const temperatures = data.days.map(d => d.temp);
+
+            const ctx = document.getElementById('myChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: jours,
+                    datasets: [{
+                        label: 'Température (°C)',
+                        data: temperatures,
+                        borderColor: 'blue',
+                        fill: false
+                    }]
+                }
+            });
+        });
+    </script>
+</body>
+</html>
