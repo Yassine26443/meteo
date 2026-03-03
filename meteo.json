@@ -1,0 +1,85 @@
+{
+  "queryCost": 1,
+  "latitude": 43.1258,
+  "longitude": 5.9306,
+  "resolvedAddress": "toulon",
+  "address": "toulon",
+  "timezone": "Europe/Paris",
+  "tzoffset": 1,
+  "days": [
+    {
+      "datetime": "2026-03-03",
+      "datetimeEpoch": 1772492400,
+      "tempmax": 60.2,
+      "tempmin": 51.5,
+      "temp": 56.3,
+      "feelslikemax": 60.2,
+      "feelslikemin": 51.5,
+      "feelslike": 56.3,
+      "dew": 49.3,
+      "humidity": 77.4,
+      "precip": 0,
+      "precipprob": 0,
+      "precipcover": 0,
+      "preciptype": null,
+      "snow": 0,
+      "snowdepth": 0,
+      "windgust": 30.2,
+      "windspeed": 21,
+      "winddir": 73.4,
+      "pressure": 1023.8,
+      "cloudcover": 68.1,
+      "visibility": 10.6,
+      "solarradiation": 127.1,
+      "solarenergy": 11,
+      "uvindex": 6,
+      "severerisk": 10,
+      "sunrise": "07:09:17",
+      "sunriseEpoch": 1772518157,
+      "sunset": "18:27:54",
+      "sunsetEpoch": 1772558874,
+      "moonphase": 0.5,
+      "conditions": "Partially cloudy",
+      "description": "Partly cloudy throughout the day.",
+      "icon": "partly-cloudy-day",
+      "stations": [
+        "E0050",
+        "LFMC",
+        "LFTH"
+      ],
+      "source": "comb"
+    }
+  ],
+  "stations": {
+    "E0050": {
+      "distance": 8812,
+      "latitude": 43.099,
+      "longitude": 5.829,
+      "useCount": 0,
+      "id": "E0050",
+      "name": "EW0050 Six Fours Les Plages FR",
+      "quality": 0,
+      "contribution": 0
+    },
+    "LFMC": {
+      "distance": 46134,
+      "latitude": 43.38,
+      "longitude": 6.38,
+      "useCount": 0,
+      "id": "LFMC",
+      "name": "LFMC",
+      "quality": 50,
+      "contribution": 0
+    },
+    "LFTH": {
+      "distance": 18059,
+      "latitude": 43.1,
+      "longitude": 6.15,
+      "useCount": 0,
+      "id": "LFTH",
+      "name": "LFTH",
+      "quality": 50,
+      "contribution": 0
+    }
+  }
+}
